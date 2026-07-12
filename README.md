@@ -1,4 +1,6 @@
-# email-pipeline
+# openclaw-emailman-workflow
+
+> The installable skill itself is named `email-pipeline` — invoke it as `/email-pipeline` in OpenClaw.
 
 An [OpenClaw](https://openclaw.ai) skill implementing a **three-prompt Gmail batch
 pipeline**: describe *which* emails to select, *what* to do with each one, and
