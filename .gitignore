@@ -1,0 +1,6 @@
+# Never commit Google OAuth material
+creds.json
+credentials.json
+client_secret*.json
+token*.json
+.DS_Store
